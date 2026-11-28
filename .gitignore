@@ -1,0 +1,5 @@
+# Claves privadas: nunca se suben al repo
+firebaseKeys.json
+*serviceAccount*.json
+.env
+node_modules/
